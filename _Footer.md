@@ -2,21 +2,6 @@
 
 ## X2 Tray Transfer 3-Point Calibration Inspection {id="x2-traytransfer-3point-calibration-inspection"}
 
-<procedure title="Handler-Vision간의 통신" id="handler-vision-comm">
-    <step>
-        <p>Handler PC가 비전의 다음 동작을 위해 적절한 위치로 카메라를 이동시킨다.</p>
-    </step>
-    <step>
-        <p>Handler PC가 Vision PC로 올바른 카메라 위치에서, 특정 작업(검사, 캘리브레이션 등)을 요청한다.</p>
-    </step>
-    <step>
-        <p>Vision PC는 Handler PC의 요청을 파싱하여 올바른 작업으로 분기 한다.</p>
-    </step>
-    <step>
-        <p>Vision PC는 카메라에서 영상을 획득 후, 요청된 작업을 수행하고 Handler PC에게 반환한다.</p>
-    </step>
-</procedure>
-
 주어진 `Camera Id`에서 검사 대상의 영상을 획득한 후, X2 Tray Transfer 3-Point Calibration 검사를 수행한다.
 
 Path:
