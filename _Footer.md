@@ -12,7 +12,9 @@ Cam Id=0x05; Inspection Type=0x20;
 
 ### Request Table {id="request-table"}
 | 필드명                                    | 필드 값 (모두 4byte단위) | 필드 값 추가 설명                                                             | 검사에 해당되는 필드 설명                | 필드 정보                    |
-|----------------------------------------|-------------------|------------------------------------------------------------------------|-------------------------------|--------------------------|
+|----------------------------------------|
+***
+-------------------|------------------------------------------------------------------------|-------------------------------|--------------------------|
 | <shortcut>1</shortcut> Prefix          | FF FF FF FF       | 모든 검사 packet의 Prefix값 <br/> [0xffffffff 로 고정]                          | [참고](#prefix)         | [참고](Prefix.md)          |
 | <shortcut>2</shortcut> Data Length     | 20 00 00 00       | Request Packet 에 담겨오는 필드의 갯수 = 8개, 각 필드는 4바이트로 총 32 바이트 수신             | [참고](#request-datalength)     | [참고](Data-Length.md)     |
 | <shortcut>3</shortcut> Common Header   | 01 00 01 00       | 패킷의 역할 <br/> ['검사 요청' = 0x010001]                                      | [참고](#request-commonheader)   | [참고](Common-Header.md)   |
@@ -43,7 +45,7 @@ Cam Id=0x05; Inspection Type=0x20;
 #### Prefix
 Packet Body의 시작점 Prefix [0xffffffff]
 
-#### Data Length (UInt32) {id="request-datalength"}
+#### [Data Length (UInt32)](#request-datalength)
 Packet Body의 크기 [0x20 = 32]
 
 #### Common Header (UInt32) {id="request-commonheader"}
@@ -120,3 +122,4 @@ Request
 <seealso>
     <!--Provide links to related how-to guides, overviews, and tutorials.-->
 </seealso>
+
