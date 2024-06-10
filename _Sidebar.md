@@ -1,11 +1,12 @@
 [Home](#home.md)
 <details>
     <summary>
-        <ul>
-            <li>one</li>
-            <li>two</li>
-            <li>three</li>
-        </ul>
+        hi
     </summary>
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+    </ul>
 </details>
 - [fdfd](#fdfd.md)
