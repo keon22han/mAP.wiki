@@ -45,7 +45,7 @@ Key=Value; (Key = Value | Key = Value);
 
 Describe what each values is used for:
 
-#### Key1 Name (type)
+#### Key1 Name (type) {#request-key1-name-type}
 Value1 Description
 
 #### Key2 Name (type) {id="request-key2-name"}
