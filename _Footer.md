@@ -27,7 +27,7 @@ Key=Value; (Key = Value | Key = Value);
 
 | 패킷 내 필드명                         | 필드 값(모두 4byte단위) | 필드 값 추가 설명 | 검사에 해당되는 필드 설명                    | 필드 정보 |
 |----------------------------------|-----------------------|------------|-----------------------------------|------|
-| `1` Key1 Name | OO OO OO OO           | 필드 값에 대한 추가 설명 | [Description](#request-key1-name) | [참고] |
+| `1` Key1 Name | OO OO OO OO           | 필드 값에 대한 추가 설명 | [Description](#request-key1-name-(type)) | [참고] |
 | `2` Key2 Name | OO OO OO OO           | 필드 값에 대한 추가 설명 | [Description](#request-key2-name) | [참고] |
 | `3` Key3 Name | OO OO OO OO           | 필드 값에 대한 추가 설명 | [Description](#request-key3-name) | [참고] |
 
@@ -45,7 +45,7 @@ Key=Value; (Key = Value | Key = Value);
 
 Describe what each values is used for:
 
-#### [Key1 Name (type)](#request-key1-name)
+#### Key1 Name (type)
 Value1 Description
 
 #### Key2 Name (type) {id="request-key2-name"}
