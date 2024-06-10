@@ -4,7 +4,7 @@
         hi
     </summary>
     <ul>
-        <li><a href="#test1.md">one</a>)</li>
+        <li><a href="#test1">one</a></li>
         <li>two</li>
         <li>three</li>
     </ul>
