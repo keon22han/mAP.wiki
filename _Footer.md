@@ -40,7 +40,7 @@ Cam Id=0x05; Inspection Type=0x20;
 
 ### Request
 
-#### Prefix (UInt32) {id="request-prefix"}
+#### Prefix
 Packet Body의 시작점 Prefix [0xffffffff]
 
 #### Data Length (UInt32) {id="request-datalength"}
