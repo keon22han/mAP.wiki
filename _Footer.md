@@ -114,6 +114,9 @@ Packet Body의 크기 [0x2c = 44]
 - 0x00 : Multipicker X1
 - 0x01 : Multipicker X2
 
+Request
+: hi
+
 <seealso>
     <!--Provide links to related how-to guides, overviews, and tutorials.-->
 </seealso>
